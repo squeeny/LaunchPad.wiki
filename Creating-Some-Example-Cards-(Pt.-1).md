@@ -6,4 +6,4 @@
 
 # Example Attack: Bash
 
-![e](github_resources/Bash.png)
+![bash](https://github.com/squeeny/LaunchPad/blob/main/github_resources/Bash.png)
